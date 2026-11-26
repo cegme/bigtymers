@@ -18,7 +18,7 @@ Priority: optional
 Architecture: all
 Depends: python3 (>= 3.9), tzdata
 Maintainer: Christan Grant <cegme@users.noreply.github.com>
-Homepage: https://ceg.me/bigtymers
+Homepage: https://ceg.me/bigtymers/
 Description: full screen analog and digital clock and countdown timer
  BigTymers shows the current time or the time left in a countdown timer
  in the terminal, with analog and digital faces, time zones and a

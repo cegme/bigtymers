@@ -7,7 +7,7 @@ It runs in the browser and in the terminal.
   <img src="docs/screenshots/timer-dark.jpg" alt="BigTymers showing a 45 minute timer with an analog face, large digits and the current time" width="820">
 </p>
 
-Browser: https://ceg.me/bigtymers
+Browser: https://ceg.me/bigtymers/
 
 Terminal, with nothing to download:
 
@@ -224,7 +224,7 @@ Playback uses `afplay`, `paplay` or `aplay`, whichever is installed.
 <summary>Hosting</summary>
 
 The site is served by GitHub Pages from the main branch.
-The `ceg.me` domain is set on the `cegme.github.io` user site, so this repository is served at `ceg.me/bigtymers`.
+The `ceg.me` domain is set on the `cegme.github.io` user site, so this repository is served at `ceg.me/bigtymers/`.
 
 </details>
 

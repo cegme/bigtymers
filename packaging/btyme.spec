@@ -3,7 +3,7 @@ Version:        %{btyme_version}
 Release:        1
 Summary:        Full screen analog and digital clock and countdown timer
 License:        MIT
-URL:            https://ceg.me/bigtymers
+URL:            https://ceg.me/bigtymers/
 Source0:        bigtymers.py
 Source1:        LICENSE
 BuildArch:      noarch

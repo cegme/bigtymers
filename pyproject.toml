@@ -12,7 +12,7 @@ requires-python = ">=3.9"
 authors = [{ name = "Christan Grant" }]
 
 [project.urls]
-Homepage = "https://ceg.me/bigtymers"
+Homepage = "https://ceg.me/bigtymers/"
 Source = "https://github.com/cegme/bigtymers"
 
 [project.scripts]
